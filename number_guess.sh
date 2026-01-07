@@ -3,6 +3,7 @@ PSQL="psql --username=freecodecamp --dbname=number_guessing_game -t --no-align -
 SECRET_NUMBER=$(( $RANDOM % 1000 + 1 ))
 echo -n "Enter your username: "
 read USERNAME
+# Query database for existing user
 USER_DATA=$($PSQL "SELECT username, games_played, best_game FROM users WHERE username = '$USERNAME'")
 if [[ -z $USER_DATA ]]
 then
