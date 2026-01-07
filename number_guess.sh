@@ -12,6 +12,7 @@ else
   IFS="|" read USERNAME GAMES_PLAYED BEST_GAME <<< "$USER_DATA"
   echo "Welcome back, $USERNAME! You have played $GAMES_PLAYED games, and your best game took $BEST_GAME guesses."
 fi
+# Initialize guess counter and start game
 GUESS_COUNT=0
 echo -n "Guess the secret number between 1 and 1000:"
 GUESS=-1
