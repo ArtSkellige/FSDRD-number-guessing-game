@@ -39,6 +39,7 @@ then
 fi
 done
 echo "You guessed it in $GUESS_COUNT tries. The secret number was $SECRET_NUMBER. Nice job!"
+# Save game results to database
 if [[ -z $USER_DATA ]]
 then
   # New user - INSERT
